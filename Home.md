@@ -8,6 +8,8 @@
 
 This is a simple plugin for the [Hearthstone Deck Tracker](https://github.com/HearthSim/Hearthstone-Deck-Tracker).
 
+
+
 ***
 
 
