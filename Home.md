@@ -1,4 +1,7 @@
-## LiadrinCounterHD
+> ## LiadrinCounterHD
+
+***
+
 
 [latest release](https://github.com/kiseiju04/LiadrinCounterHDT/releases/tag/1.0)
 
